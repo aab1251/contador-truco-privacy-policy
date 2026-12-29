@@ -27,7 +27,7 @@
 </head>
 <body>
     <h1>Política de Privacidad - Contador Truco</h1>
-    <p><em>Última actualización: 28 de diciembre de 2026</em></p>
+    <p><em>Última actualización: 29 de diciembre de 2026</em></p>
 
     <h2>Información que recopilamos</h2>
     <p>Para anotar partidas no hace falta crear una cuenta. Sin cuenta, los puntajes, nombres de jugadores, historial y preferencias se guardan solo en su dispositivo.</p>
@@ -36,8 +36,9 @@
     <h2>Cuenta (opcional)</h2>
     <p>Puede iniciar sesión con Apple o con Google. Recibimos de ellos un identificador de su cuenta y, según el caso, su nombre y correo electrónico.</p>
     <ul>
-        <li>En nuestro servidor guardamos el proveedor (Apple o Google), una huella cifrada del identificador y del correo (no el correo en sí) y la fecha del último inicio de sesión.</li>
-        <li>Su nombre y correo no se guardan en el servidor como datos de la cuenta. El nombre se usa en su dispositivo para proponerle cómo figurar en un grupo.</li>
+        <li>En nuestro servidor guardamos el proveedor (Apple o Google), su nombre y correo cifrados, una huella cifrada del identificador y del correo, la fecha del último inicio de sesión y si aceptó recibir novedades.</li>
+        <li>El cifrado de su nombre y correo es híbrido poscuántico (ML-KEM-1024 con X25519, y AES-256): la clave que permite leerlos no está en nuestros servidores y la tiene solo el responsable. Los usamos para identificar su cuenta, darle soporte y avisarle sobre el servicio.</li>
+        <li>Solo si marca la casilla, que empieza sin marcar, le enviamos novedades y promociones por correo. Puede darse de baja cuando quiera en <strong>Grupo compartido</strong> o escribiéndonos, sin perder su cuenta. Al borrar la cuenta se eliminan su nombre y correo.</li>
         <li>La sesión se guarda en el almacenamiento seguro de su dispositivo.</li>
     </ul>
 
